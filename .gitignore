@@ -1,0 +1,9 @@
+/kilo
+/kilo.exe
+*.o
+*.tmp
+*.swp
+*.swo
+*~
+/core
+/core.*
